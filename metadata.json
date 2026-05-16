@@ -1,0 +1,6 @@
+{
+  "name": "VectraQuant++",
+  "description": "High-performance C++ quantitative analytics core focused on speed and SIMD-vectorized performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
